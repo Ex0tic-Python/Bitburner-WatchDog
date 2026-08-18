@@ -1,0 +1,103 @@
+.Progress-Node {
+    /* Just some definitions */
+    --accent_green: #00c200;
+    --bg_grey: #141413;
+    --border_size: 2px;
+    --border_radi: 15px;
+
+    /* Node is preset to be this big */
+    width: 250px;
+    height: 150px;
+    margin: 20px;
+    color: var(--accent_green);  /* Notice no BG color as we need a tab effect */
+    flex-shrink: 0;  /* Makes sure on window resizing it doesn't shrink */
+}
+
+.Node-Header {
+    height: 30px;
+    width: 200px;
+    background-color: var(--bg_grey);
+
+    border-style: solid;
+    border-width: var(--border_size);
+    border-radius: var(--border_radi);
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    
+    /* Idek what this does, gl with that */
+    position: relative;
+    border-bottom-color: var(--accent_green);
+    border-bottom-style: dashed;
+    margin-bottom: -3px;
+}
+.Node-Header span {
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+.Node-Description {
+    height: 120px;
+    background-color: var(--bg_grey);
+    
+    border-style: solid;
+    border-width: var(--border_size);
+    border-radius: var(--border_radi);
+    border-top-left-radius: 0px;
+}
+
+.Node-Info {
+    height: 20px;
+    line-height: 15px;
+}
+.Node-Info span {
+    font-style: italic;
+    margin-left: 10px;
+    font-size: 10px;
+}
+
+.Node-Action {
+    height: 45px;
+}
+.Node-Action span {
+    margin-left: 10px;
+    font-size: 16px;
+    display: inline-block;  /* So the text wraps as needed */
+}
+
+.Node-Progress {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    display: flex;
+    height: 20px;
+}
+.Node-Progress progress {
+    appearance: none;
+    height: inherit;
+    width: 190px;
+    animation-duration: 1s;
+}
+progress::-webkit-progress-bar {
+  background-color: black;
+  border-radius: 20px;
+}
+progress::-webkit-progress-value {
+  background-color: var(--accent_green);
+  border-radius: 20px;
+}
+.Node-Progress span {
+    width: 40px;
+    text-align: center;
+}
+
+.Node-Progress-Info {
+    margin-top: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 15px;
+    line-height: 12px;
+}
+.Node-Progress-Info span {
+    font-size: 10px;
+    font-style: italic;
+}
